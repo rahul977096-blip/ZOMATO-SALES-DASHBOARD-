@@ -1,0 +1,1 @@
+This dashboard provides a comprehensive analysis of Zomato sales data spanning from January to April. It evaluates key performance indicators like total transactions, quantity sold, and average order size. Additionally, it highlights customer behavior across restaurant types, payment modes, and membership tiers.
